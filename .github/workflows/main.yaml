@@ -16,7 +16,7 @@ on:
 
 jobs:
   build:
-    runs-on: ubuntu-latest # Используем последнюю версию Ubuntu в качестве виртуальной машины (обычно 4 ядра CPU, 7GB RAM)
+    runs-on: ubuntu-22.04 # GCC 11/12: OpenWrt 24.10 host tools (dtc 1.7.1) fail with GCC 15 on ubuntu-latest
 
     steps:
       - name: Checkout Repository
