@@ -2,3 +2,10 @@
 /mtk-openwrt-feeds
 /openwrt
 /my_files/files
+
+# macOS
+.DS_Store
+
+# Editor backups / temp
+*~
+*.swp

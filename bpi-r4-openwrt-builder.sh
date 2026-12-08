@@ -20,6 +20,7 @@ source $BASE_DIR/scripts/patches.sh
 echo "Go to $WORK_DIR"
 cd $BASE_DIR/$WORK_DIR
 source $BASE_DIR/scripts/packages.sh
+echo "Prepare autobuild"
+bash ../$MTK_WORK_DIR/autobuild/unified/autobuild.sh filogic-mac80211-mt7988_rfb-mt7996 prepare
 echo "Start autobuild"
-echo "$MTK_WORK_DIR/autobuild/unified/autobuild.sh filogic-mac80211-mt7988_rfb-mt7996 log_file=make"
-bash ../$MTK_WORK_DIR/autobuild/unified/autobuild.sh filogic-mac80211-mt7988_rfb-mt7996 log_file=make
+bash ../$MTK_WORK_DIR/autobuild/unified/autobuild.sh filogic-mac80211-mt7988_rfb-mt7996 build
