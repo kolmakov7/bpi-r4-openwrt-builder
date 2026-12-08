@@ -16,3 +16,9 @@ luci-app-temp-status
 luci-app-upnp
 luci-theme-argon
 luci-theme-aurora
+fancontrol
+luci-app-fancontrol
+sub-converter
+luci-app-sub-converter
+bandix
+luci-app-bandix

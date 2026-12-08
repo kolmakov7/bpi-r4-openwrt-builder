@@ -2,7 +2,7 @@
 echo "Init"
 OPENWRT_BRANCH="openwrt-24.10"
 OPENWRT_COMMIT="77d54cca84ffbb7754d592712ee96b0fcbff0d92" #jsonfilter: fix memory leak in jsonfilter
-MTK_BRANCH="master"
+MTK_BRANCH="main"
 MTK_COMMIT="1823bb66e40b3a5db7b0a8b26e7022c074fbe3f2" #[MAC80211][kernel-6.6/kernel-6.12][wed][Add WED version3 support RROQM bypass wo]
 
 BASE_DIR="$(pwd)"
@@ -20,7 +20,7 @@ M_LIST="$BASE_DIR/$CONFIG_DIR/enable_m.txt"
 
 repos=(
     "https://git.openwrt.org/openwrt/openwrt.git $WORK_DIR $OPENWRT_BRANCH $OPENWRT_COMMIT"
-    "https://git01.mediatek.com/openwrt/feeds/mtk-openwrt-feeds $MTK_WORK_DIR $MTK_BRANCH $MTK_COMMIT"
+    "https://github.com/mediatek/mtk-openwrt-feeds.git $MTK_WORK_DIR $MTK_BRANCH $MTK_COMMIT"
 )
 
 copy_rules=()

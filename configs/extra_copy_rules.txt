@@ -1,4 +1,3 @@
-sms_tool sms_tool/
 modemdata/modemdata modemdata/
 luci-app-modemdata/luci-app-modemdata luci-app-modemdata/
 luci-app-sms-tool-js/luci-app-sms-tool-js luci-app-sms-tool-js/
@@ -7,9 +6,6 @@ openwrt-nekobox/luci-app-nekobox luci-app-nekobox/
 openwrt-nekobox/luci-theme-spectra luci-theme-spectra/
 zapret-openwrt/luci-app-zapret luci-app-zapret/
 zapret-openwrt/zapret zapret/
-zapret-openwrt/zapret-ip2net zapret-ip2net/
-zapret-openwrt/zapret-mdig zapret-mdig/
-zapret-openwrt/zapret-tpws zapret-tpws/
 awg-openwrt/amneziawg-tools amneziawg-tools/
 awg-openwrt/kmod-amneziawg kmod-amneziawg/
 awg-openwrt/luci-proto-amneziawg luci-proto-amneziawg/
@@ -18,3 +14,9 @@ luci-app-temp-status luci-app-temp-status/
 ssclash ssclash/
 luci-theme-aurora luci-theme-aurora/
 luci-theme-argon luci-theme-argon/
+luci-app-fancontrol/luci-app-fancontrol luci-app-fancontrol/
+luci-app-fancontrol/fancontrol fancontrol/
+openwrt-sub-converter/luci-app-sub-converter luci-app-sub-converter/
+openwrt-sub-converter/sub-converter sub-converter/
+luci-app-bandix/luci-app-bandix luci-app-bandix/
+openwrt-bandix/openwrt-bandix openwrt-bandix/
